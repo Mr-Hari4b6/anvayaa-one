@@ -1,0 +1,2 @@
+{"name":"anvayaa-one","private":true,"workspaces":["apps/*","packages/*"],"engines":{"node":">=20"},
+"scripts":{"dev:web":"npm run dev -w web","dev:api":"npm run dev -w api","build":"npm run build -w web && npm run typecheck -w api","seed":"npm run seed -w api"}}
